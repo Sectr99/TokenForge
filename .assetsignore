@@ -1,0 +1,13 @@
+# Files Cloudflare should not serve as static assets (gitignore syntax)
+.git
+.gitignore
+.assetsignore
+.wrangler
+.claude/
+CLAUDE.md
+wrangler.jsonc
+package.json
+README.md
+CHANGELOG.md
+LICENSE
+docs/
