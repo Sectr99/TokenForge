@@ -1,5 +1,13 @@
-# Cloudflare Pages cache rules
-# https://developers.cloudflare.com/pages/configuration/headers/
+# Cloudflare static asset headers
+# https://developers.cloudflare.com/workers/static-assets/headers/
+
+# Content-Security-Policy. The zone adds HSTS, X-Frame-Options, nosniff,
+# Referrer-Policy and Permissions-Policy (Transform Rule "Security headers").
+# The sha256 hash allows the one inline script in index.html (the theme loader).
+# Change that script and the hash must change too:
+#   python3 -c "import re,hashlib,base64;s=open('index.html').read();print(base64.b64encode(hashlib.sha256(re.search(r'<script>(.*?)</script>',s,re.S).group(1).encode()).digest()).decode())"
+/*
+  Content-Security-Policy: default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests; script-src 'self' 'sha256-OHNrxxaHN51Tx+7gmG/zimgKs2GQT5k9gpfDFlePEgw=' https://static.cloudflareinsights.com; img-src 'self' data: blob:
 
 # Border PNGs — immutable once deployed (content-addressed by filename)
 /assets/borders/*
