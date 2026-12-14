@@ -1,5 +1,15 @@
 # Changelog
 
+## [3.0.1] - 2026-12-14
+
+### Added
+- A short "How to make a VTT token" guide below the tool
+- Search and link-preview tags: a descriptive title and description, canonical URL, Open Graph and Twitter Card tags with `assets/og.jpg`, and `WebApplication` structured data
+- `robots.txt` and `sitemap.xml`
+
+### Fixed
+- Footer links pointed at the old `Sectr99/Tokenizer` repository name
+
 ## [3.0.0] - 2026-10-26
 
 ### Changed
