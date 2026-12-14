@@ -175,6 +175,16 @@ body::before {
   .seg:not(.seg--small):has(> :nth-child(4)) { grid-auto-flow: row; grid-template-columns: 1fr 1fr; }
 }
 
+/* ── Guide: plain text below the tool ── */
+.guide { max-width: var(--measure); margin: 0 auto; padding: 32px var(--gutter) 16px; }
+.guide h2 { font: 600 var(--fs-16)/1 var(--display); letter-spacing: 0.1em; text-transform: uppercase; padding-bottom: 10px; border-bottom: 3px solid var(--rule); margin-bottom: 20px; }
+.guide h3 { font: 600 var(--fs-14)/1.2 var(--display); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 8px; }
+.guide p { color: var(--ink-2); text-wrap: pretty; }
+.guide-cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+.guide-more { margin-top: 24px; font-style: italic; }
+.guide a { color: inherit; }
+@media (max-width: 920px) { .guide-cols { grid-template-columns: minmax(0, 1fr); gap: 20px; } }
+
 /* ── Colophon footer: double rule inset to content, centred ── */
 .site-footer { position: relative; max-width: var(--measure); margin: 24px auto 0; padding: 28px var(--gutter) 48px; color: var(--ink-3); font-size: var(--fs-12); line-height: 1.55; text-align: center; }
 .site-footer::before, .site-footer::after { content: ''; position: absolute; left: var(--gutter); right: var(--gutter); }

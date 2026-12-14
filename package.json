@@ -1,6 +1,6 @@
 {
   "name": "tokenforge",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "private": true,
   "scripts": {
     "start": "npx --yes serve@14 . -l 3000"
